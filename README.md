@@ -66,3 +66,5 @@ Berkas situs ini adalah hasil `scripts/bangun-web-standalone.mjs` dari
 kode sumber VAULTA (ZIP kode sumber bisa diunduh dari dalam aplikasi,
 di layar kunci/Pengaturan). Untuk memperbarui: build ulang standalone,
 salin hasil `dist/` ke repo ini (ikon PNG di-base64-kan), lalu push.
+
+Deploy: GitHub Actions (Source: GitHub Actions).
