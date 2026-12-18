@@ -81,3 +81,16 @@ Deploy: GitHub Actions (Source: GitHub Actions).
 - Tag + pencarian operator, pratinjau duplikat impor (Bitwarden/
   LastPass/KeePass/1Password/browser), skor kesehatan, generator PIN,
   progres+batal lampiran, panel kuota dengan peringatan 80/90%.
+
+## Mesin Chatbot + pemaksimalan menuju 98/99 (2026-12-18)
+
+- Mesin ke-21 Chatbot panduan VAULTA: lokal penuh dan offline, BM25 hibrida
+  + stemming Indonesia + trigram atas basis pengetahuan panduan semua mesin,
+  jawaban bersumber dan mengaku tidak tahu, saran pertanyaan, tombol aksi ke
+  fitur terkait, suara masuk/keluar Web Speech, riwayat terenkripsi kunci
+  brankas. Isi brankas/password tidak pernah dibaca atau dikirim chatbot.
+  Adapter AI eksternal opsional bawaan mati dengan API key milik pengguna.
+- Pindai QR TOTP, daftar kata passphrase diperbesar, target sentuh 44px dan
+  fokus terlihat, harness uji scripts/uji-vaulta.ts.
+- Persentase jujur rata-rata 21 mesin ±95,2%, belum 98/99: sisa terkunci
+  bukti HP asli, Client ID Drive, audit independen, dan zod/ws terhalang SDK.
