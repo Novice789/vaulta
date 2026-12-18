@@ -16,9 +16,9 @@
 // cache baru dan cache lama dibersihkan. Di Muse berkas ini tidak
 // diterbitkan (batas pipeline platform; lihat client/build.mjs).
 
-const CACHE_VERSION = "c784e8663a32432c";
+const CACHE_VERSION = "cf402b8d08ca3178";
 const CACHE_NAME = `vaulta-shell-${CACHE_VERSION}`;
-const PRECACHE_URLS = ["./","./index.html","./assets/main-p41xja69.js","./assets/main-xzv7xfhh.css","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png"];
+const PRECACHE_URLS = ["./","./index.html","./assets/main-mxc0ynxr.js","./assets/main-t26wrqf4.css","./manifest.webmanifest","./icons/icon-192.png","./icons/icon-512.png","./icons/icon-maskable-512.png","./icons/apple-touch-icon.png"];
 
 // Ekstensi berkas cangkang yang boleh disimpan di cache. Di luar daftar ini
 // (termasuk semua endpoint API) permintaan diteruskan ke jaringan apa adanya.
