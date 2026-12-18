@@ -1,0 +1,50 @@
+name: Deploy VAULTA ke GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Ambil berkas situs
+        uses: actions/checkout@v4
+
+      - name: Siapkan situs (dekode ikon PNG dari base64)
+        run: |
+          mkdir -p site/assets site/icons
+          cp index.html manifest.webmanifest sw.js site/
+          cp assets/* site/assets/
+          cp icons/icon.svg site/icons/
+          for f in icons/*.png.b64; do
+            base64 -d "$f" > "site/icons/$(basename "$f" .b64)"
+          done
+          ls -la site site/assets site/icons
+
+      - name: Konfigurasi GitHub Pages
+        uses: actions/configure-pages@v6
+        with:
+          enablement: true
+
+      - name: Unggah artefak Pages
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+
+      - name: Deploy ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
