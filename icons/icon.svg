@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Logo VAULTA">
+  <!-- Sumber vektor ikon PWA VAULTA; geometri sama dengan VaultaLogo di
+       client/src/App.tsx. PNG 192/512/maskable/apple-touch di folder ini
+       dihasilkan dari bentuk yang sama. -->
+  <defs>
+    <linearGradient id="vaulta-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="55%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <clipPath id="vaulta-clip">
+      <rect x="2" y="2" width="96" height="96" rx="20" />
+    </clipPath>
+  </defs>
+  <rect x="2" y="2" width="96" height="96" rx="20" fill="#070d21" />
+  <rect x="2" y="2" width="96" height="96" rx="20" fill="none" stroke="#26315c" stroke-width="1.5" />
+  <g clip-path="url(#vaulta-clip)">
+    <path d="M13 13 L33 13 L50 54 L67 13 L87 13 L59 89 L41 89 Z" fill="url(#vaulta-grad)" />
+    <path d="M6 47 L94 31 L94 41 L6 57 Z" fill="#070d21" />
+    <path d="M6 58.5 L94 42.5 L94 45 L6 61 Z" fill="#22d3ee" opacity="0.55" />
+    <g fill="#ffffff">
+      <circle cx="50" cy="33" r="6" />
+      <path d="M46.8 36.5 L53.2 36.5 L55 50 L45 50 Z" />
+    </g>
+  </g>
+</svg>
