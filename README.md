@@ -68,3 +68,16 @@ di layar kunci/Pengaturan). Untuk memperbarui: build ulang standalone,
 salin hasil `dist/` ke repo ini (ikon PNG di-base64-kan), lalu push.
 
 Deploy: GitHub Actions (Source: GitHub Actions).
+
+## Pemaksimalan 2026-12-18
+
+- Kit bencana + checklist kesiapan di Pengaturan (alamat resmi, langkah
+  pulih dari perangkat baru, yang wajib disimpan di luar HP).
+- Kit pemulihan berkode sekali tampil, bekerja tanpa server.
+- Cadangan otomatis Google Drive (hanya cadangan terenkripsi, scope
+  drive.file, folder VAULTA Cadangan, retensi maksimal 3 berkas unik
+  bertanggal-jam, verifikasi sebelum hapus yang lama). Butuh Google
+  OAuth Client ID milik pengguna; panduan di dalam aplikasi.
+- Tag + pencarian operator, pratinjau duplikat impor (Bitwarden/
+  LastPass/KeePass/1Password/browser), skor kesehatan, generator PIN,
+  progres+batal lampiran, panel kuota dengan peringatan 80/90%.
